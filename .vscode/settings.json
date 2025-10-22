@@ -1,0 +1,14 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python-envs.defaultPackageManager": "ms-python.python:pip",
+    "python-envs.pythonProjects": [
+        {
+            "path": "",
+            "envManager": "ms-python.python:conda",
+            "packageManager": "ms-python.python:conda"
+        }
+    ],
+    "python.defaultInterpreterPath": "C:\\Users\\remem\\anaconda3\\envs\\agentic-rag-local\\python.exe",
+    "terminal.integrated.scrollback": 100000
+    
+}
